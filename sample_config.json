@@ -1,0 +1,10 @@
+{
+    "APPID": "345678",
+    "SANC": "example.domain.com",
+    "CN": "example-cert",
+    "Approver": "manager1",
+    "Requestor": "babuRao",
+    "Country": "US",
+    "City": "Rutherford",
+    "State": "NJ"
+}
